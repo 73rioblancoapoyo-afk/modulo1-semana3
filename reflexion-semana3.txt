@@ -1,0 +1,6 @@
+Pregunta 9 — Reflexión de la semana
+¿Por qué es importante que los proyectos de software mantengan un registro de cambios usando herramientas como Git?
+1 garantiza la supervivencia del código, elimina el miedo a cometer errores y permite que decenas de programadores colaboren en el mismo archivo sin destruirse el trabajo mutuamente. 
+2 Red de seguridad absoluta
+
+3 Activación de procesos
